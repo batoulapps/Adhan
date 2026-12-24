@@ -9,6 +9,10 @@ All astronomical calculations are high precision equations directly from the boo
 by the Astronomical Applications Department of the U.S. Naval Observatory and the Earth System Research Laboratory 
 of the National Oceanic and Atmospheric Administration.
 
+## Calculation references
+
+The [reference collection](References/README.md) records the sources, calculation choices and timetable comparisons for Singapore, Malaysia, Kelantan and Indonesia. It includes instructions for reproducing the studies across changes to the library.
+
 ## Repositories
 
 - ### [adhan-swift](https://github.com/batoulapps/adhan-swift) 
